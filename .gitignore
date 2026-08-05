@@ -1,0 +1,39 @@
+# Database files
+*.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+*.egg
+
+# Environment
+.env
+
+# Node
+node_modules/
+dist/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ML Models (large files)
+bge-large-zh/
+models/
+
+# All generated data
+data/
+
+# Archives
+*.zip
+*.tar.gz
+
+# OS
+desktop.ini
+Thumbs.db
+.DS_Store
